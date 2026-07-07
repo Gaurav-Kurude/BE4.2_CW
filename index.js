@@ -19,7 +19,7 @@ async function createMovie(movieData) {
 app.post("/movies", async (req, res) =>{
     try{
         const savedMovie = await createMovie(req.body);
-        res.status(201).json({error: "movie added successfully.", movie: savedMovie});
+        res.status(201).json({message: "movie added successfully.", movie: savedMovie});
 
     } catch (error){
         res.status(500).json({error: "Failed to add movie"});
